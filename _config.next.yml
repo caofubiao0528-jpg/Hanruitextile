@@ -1,0 +1,37 @@
+# Next主题配置 - 纺织品出口网站
+
+# 选用Muse风格，干净简洁
+scheme: Muse
+
+# 打开深色模式切换
+darkmode: true
+
+# 菜单配置
+menu:
+  首页: / || fa fa-home
+  关于我们: /about/ || fa fa-user
+  产品系列: /categories/产品系列/ || fa fa-th-large
+  联系我们: /contact/ || fa fa-envelope
+  博客: /archives/ || fa fa-archive
+
+# 显示菜单图标
+menu_settings:
+  icons: true
+  badges: false
+
+# 侧边栏设置
+sidebar:
+  position: left
+  display: always
+
+# 开启搜索
+search:
+  path: /search.json
+  enable: true
+
+# 底部版权信息
+footer:
+  since: 2026
+  powered: true
+  copyright:
+    enable: true
